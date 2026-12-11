@@ -1,0 +1,963 @@
+[
+ {
+  "id": 1,
+  "name": "오마이캠프 (주)하비스",
+  "region_sido": "인천",
+  "region_detail": "인천",
+  "categories": [
+   "camper",
+   "flat"
+  ],
+  "work": "PV5 카고 2인승 정식 캠핑카 제작, 단열·방음·접이식 침상·수납 개조",
+  "price_public": "약 690만원 (PV5 카고 2인승 캠핑카 제작 견적)",
+  "price_note": "",
+  "tel": [
+   "032-287-7779"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://www.ohmycamp.com"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 2,
+  "name": "오토홈스 (큐브밴)",
+  "region_sido": "경기",
+  "region_detail": "경기 포천",
+  "categories": [
+   "camper"
+  ],
+  "work": "큐브밴 PV5 패신저·카고: 전동 4주식 팝업루프, 1열 회전시트, 멀티키친(냉장고·인덕션), 4인 승차·4인 취침 정식 인증 캠핑카",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1588-8327"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "http://autohomes.co.kr"
+   }
+  ],
+  "photo": "images/companies/2.jpg",
+  "photo_credit": "오토홈스",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 3,
+  "name": "(주)코지캠핑카마켓 (코지밴)",
+  "region_sido": "경기",
+  "region_detail": "경기 안성",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 기반 2인승·2인 취침 코지밴: 트렁크 접이식 세면대, 60L 매립 오수탱크, 무수변기, 50L 냉장고, 변환침상",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1599-1765"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 4,
+  "name": "코지모터홈",
+  "region_sido": "경기",
+  "region_detail": "경기 김포",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 캠핑카: 전동 리프트업 테이블, 풀 주방 시스템",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1660-1925"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 5,
+  "name": "패밀리카라반 · FCP 용인직영점",
+  "region_sido": "경기",
+  "region_detail": "경기 용인",
+  "categories": [
+   "camper",
+   "flat"
+  ],
+  "work": "PV5 패신저·카고 리무진 특장: 2열 3인 전동 침대시트, 대리석 플로어, 팝업루프, 1열 회전시트, 디자인카고+다이닝룸",
+  "price_public": "패신저 380만원~ / 팝업루프 1,100만원 / 디자인카고+다이닝룸 390만원 (VAT 별도)",
+  "price_note": "",
+  "tel": [
+   "1877-8262"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://familycaravan.net/"
+   }
+  ],
+  "photo": "images/companies/5.jpg",
+  "photo_credit": "패밀리카라반",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 6,
+  "name": "천성레포츠",
+  "region_sido": "대전",
+  "region_detail": "대전",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 카고 격벽 탈거 + L트랙 3점식 인증 시트로 합법 4인승·2인 취침 캠핑카, 4주식 팝업루프(옵션)",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-2157-9457"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://www.tcreports.co.kr/"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 7,
+  "name": "밴텍D&C (이벤 PV5)",
+  "region_sido": "경기",
+  "region_detail": "경기 안성",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 4인승 구조변경 캠핑카: 210cm 전동 평탄화 침대시트, 서랍식 냉장고, 사이드 가구, 4주식 팝업루프",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1577-0552"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 8,
+  "name": "휴먼캠핑카",
+  "region_sido": "경북",
+  "region_detail": "경북 김천",
+  "categories": [
+   "camper",
+   "office"
+  ],
+  "work": "PV5 카고 격벽 탈거 + 인증 시트 4인승 이동사무실, 전동 시트·팝업루프 PV5 캠핑카",
+  "price_public": "690만원 (기본 제작 패키지, 차량 가격·추가 옵션 별도)",
+  "price_note": "",
+  "tel": [
+   "010-5044-0686"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 9,
+  "name": "엔이파파캠핑카 (NEPAPA)",
+  "region_sido": "경기",
+  "region_detail": "경기 부천",
+  "categories": [
+   "camper",
+   "office"
+  ],
+  "work": "PV5 카고 이동식 사무실·캠핑 겸용: 편백 침상, 요트바닥, 방음·단열, 합법 오픈격벽, 이동식 사무실 구조변경",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-6464-5578"
+  ],
+  "links": [
+   {
+    "label": "네이버 인플루언서홈",
+    "href": "https://in.naver.com/nefamily"
+   },
+   {
+    "label": "네이버 블로그",
+    "href": "https://blog.naver.com/ddf929292"
+   }
+  ],
+  "photo": "images/companies/9.jpg",
+  "photo_credit": "엔이파파캠핑카",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 10,
+  "name": "디파트 캠핑카",
+  "region_sido": "경기",
+  "region_detail": "경기 남양주",
+  "categories": [
+   "camper",
+   "office"
+  ],
+  "work": "PV5 4인승 실내 개조: 전동시트, 4인 확장 테이블, 평탄화 침상, 좌석 아래 서랍식 냉장고·전자레인지, 캠핑카·이동사무실 선택",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "031-511-4918"
+  ],
+  "links": [
+   {
+    "label": "유튜브",
+    "href": "https://www.youtube.com/watch?v=WNUgkOCxneA"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 11,
+  "name": "왠로캠핑카",
+  "region_sido": "전남",
+  "region_detail": "전남 장성",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 카고 독립 샤워실·틸팅 세면대·청수 70L, V2L 연동 독립 배터리, 변환침상, 65L DC 냉장고",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1899-9462"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 12,
+  "name": "카이저 모터스",
+  "region_sido": "인천",
+  "region_detail": "인천",
+  "categories": [
+   "camper",
+   "flat"
+  ],
+  "work": "PV5 전동 차박 패키지: 원터치 전동 오픈격벽·워크스루, 전동 침상시트, 시트 하부 냉장고·이동식 변기 수납",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-7795-7468"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 13,
+  "name": "썬마운틴",
+  "region_sido": "경기",
+  "region_detail": "경기 여주",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 패신저 전동 팝업루프 + 순정 시트 + 조립식 가구(침상·테이블·수납 전환) 4인 취침",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-5575-2235"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 14,
+  "name": "타이탄캠프",
+  "region_sido": "충남",
+  "region_detail": "충남 금산",
+  "categories": [
+   "camper"
+  ],
+  "work": "PV5 카고 4인승 캠핑카: 11자 롱레일, 침대형 시트, 1열 회전, 4주식 팝업텐트, 전동 슬라이딩 싱크대",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "041-752-2220"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 15,
+  "name": "무브캠프",
+  "region_sido": "경남",
+  "region_detail": "경남 양산",
+  "categories": [
+   "camper"
+  ],
+  "work": "캠핑카 제작·정비, 스타리아·PV5 카고 맞춤 개조(확장형 베드박스, 탈착식 수전)",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-3065-5400"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 16,
+  "name": "LM모터스 ((주)엘앰)",
+  "region_sido": "경기",
+  "region_detail": "경기 파주",
+  "categories": [
+   "camper",
+   "office"
+  ],
+  "work": "PV5 컨버전: 루프탑 텐트, 마주보는 시트·테이블 라운지, 올인원 키친, 이동식 사무실·행사지원차량 맞춤제작",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1866-0120"
+  ],
+  "links": [
+   {
+    "label": "PV5 소개",
+    "href": "https://www.lmmotors.kr/pv5_intro.php"
+   }
+  ],
+  "photo": "images/companies/16.jpg",
+  "photo_credit": "LM모터스",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 17,
+  "name": "프리모모터스",
+  "region_sido": "광주",
+  "region_detail": "광주",
+  "categories": [
+   "camper"
+  ],
+  "work": "카니발 하이리무진 특장 전문, PV5 외장·이동공간 개조",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "062-523-2011"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "http://www.primomotors.co.kr/index_2.php"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 18,
+  "name": "서원모터스 (SW)",
+  "region_sido": "인천",
+  "region_detail": "인천",
+  "categories": [
+   "flat",
+   "office",
+   "camper"
+  ],
+  "work": "PV5 전용 상품: SW 컬러 카고(구변 없이 차박)·컬러 오피스·스마트 오픈격벽·패신저 아웃도어. 전국 협력점에서 설치",
+  "price_public": "컬러 카고 패키지 350만원 (부가세 포함)",
+  "price_note": "",
+  "tel": [
+   "1668-3930"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://www.seowonmotors.com"
+   },
+   {
+    "label": "카카오톡 상담",
+    "href": "http://pf.kakao.com/_fAmrG/chat"
+   }
+  ],
+  "photo": "images/companies/18.jpg",
+  "photo_credit": "서원모터스",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 19,
+  "name": "아트원 (ARTONE)",
+  "region_sido": "대전",
+  "region_detail": "대전",
+  "categories": [
+   "flat",
+   "office"
+  ],
+  "work": "PV5 통합 패키지(전동 오픈격벽 MP-1, 시트, 바닥·방음단열·트리밍): 구조변경 없이 카고를 유지하며 차박·업무 겸용",
+  "price_public": "통합패키지 5번(실속 차박) 830만원",
+  "price_note": "",
+  "tel": [
+   "1544-7228"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://www.artonemall.com"
+   },
+   {
+    "label": "네이버 블로그",
+    "href": "https://blog.naver.com/artonemall"
+   }
+  ],
+  "photo": "images/companies/19.jpg",
+  "photo_credit": "아트원",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 20,
+  "name": "굿잡카",
+  "region_sido": "경기",
+  "region_detail": "경기 부천",
+  "categories": [
+   "flat",
+   "electric"
+  ],
+  "work": "PV5 패신저·카고 차박·업무 개조: 요트바닥, 수납가구, 커튼·모기장, 파워뱅크, 시트 개조, 무시동 히터",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-4080-2299"
+  ],
+  "links": [
+   {
+    "label": "PV5 페이지",
+    "href": "https://xn--mf0bp90c0ze.com/pv5"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 21,
+  "name": "코반알브이 (광일산업)",
+  "region_sido": "충북",
+  "region_detail": "충북 청주 / 충남 금산",
+  "categories": [
+   "flat"
+  ],
+  "work": "PV5 카고 베이직세트(인테리어 바닥 + 평탄화 가구키트 + 매트리스 + 테이블봉), 가구키트 직접 설치용 판매",
+  "price_public": "베이직세트 231만원~ (VAT 포함) / 평탄화 가구키트 89만원~",
+  "price_note": "",
+  "tel": [
+   "1644-5389"
+  ],
+  "links": [
+   {
+    "label": "PV5 상품",
+    "href": "https://covan.co.kr/ko/products/pv5-basic"
+   }
+  ],
+  "photo": "images/companies/21.jpg",
+  "photo_credit": "코반알브이",
+  "official_partner": false,
+  "updated": "2026-12-12",
+  "sido_also": [
+   "충남"
+  ]
+ },
+ {
+  "id": 22,
+  "name": "카앤박 CAR&PARK",
+  "region_sido": "경북",
+  "region_detail": "경북 칠곡",
+  "categories": [
+   "flat",
+   "office"
+  ],
+  "work": "PV5 카고 구조변경(이동사무실차·캠핑카), 구조변경 없는 평탄화 침상·단열·수납 가구 제작",
+  "price_public": "이동사무실차 구조변경 포함 약 300만원 (책상·의자·수납함 구성 사례)",
+  "price_note": "",
+  "tel": [
+   "054-975-3888"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://carnpark.co.kr/"
+   },
+   {
+    "label": "네이버 블로그",
+    "href": "https://blog.naver.com/carnpark_"
+   }
+  ],
+  "photo": "images/companies/22.jpg",
+  "photo_credit": "카앤박",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 23,
+  "name": "캠핑리버 (영우컴퍼니)",
+  "region_sido": "대구",
+  "region_detail": "대구",
+  "categories": [
+   "flat",
+   "shelf",
+   "electric"
+  ],
+  "work": "PV5 용품·시공: 평탄화 키트, 선반, 도킹텐트·루프랙, 파워뱅크 매립·주행충전기·인버터",
+  "price_public": "평탄화 키트류 상품가 약 20만~250만원대 (설치비·차종별 상이)",
+  "price_note": "",
+  "tel": [
+   "010-7941-4124"
+  ],
+  "links": [
+   {
+    "label": "PV5 페이지",
+    "href": "https://campingriver.co.kr/vehicles/pv5/"
+   }
+  ],
+  "photo": "images/companies/23.jpg",
+  "photo_credit": "캠핑리버",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 24,
+  "name": "N모터스 (엔모터스)",
+  "region_sido": "대구",
+  "region_detail": "대구",
+  "categories": [
+   "office",
+   "flat"
+  ],
+  "work": "서원모터스 협력점: PV5 컬러 오피스(이동식 사무실) 패키지, 스마트 오픈격벽·방음 시공",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-5912-3433"
+  ],
+  "links": [
+   {
+    "label": "카카오톡 상담",
+    "href": "https://pf.kakao.com/_xmdtxej/chat"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 25,
+  "name": "디팩토리 부산",
+  "region_sido": "부산",
+  "region_detail": "부산",
+  "categories": [
+   "flat",
+   "shelf"
+  ],
+  "work": "PV5 카고 합법 인증 오픈격벽 + 1열 회전시트, 알루미늄 바닥, 선반, PPF. PV5 데모카 체험 가능",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-2058-5222"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 26,
+  "name": "아지트 AZIT (아지트튜닝샵)",
+  "region_sido": "경기",
+  "region_detail": "경기 용인",
+  "categories": [
+   "shelf",
+   "flat"
+  ],
+  "work": "PV5 카고 애니커스텀 선반 설치, 알루미늄 체크판 바닥, 합법 오픈격벽",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-3793-0226"
+  ],
+  "links": [
+   {
+    "label": "네이버 블로그",
+    "href": "https://m.blog.naver.com/wjdtns1721"
+   }
+  ],
+  "photo": "images/companies/26.jpg",
+  "photo_credit": "아지트",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 27,
+  "name": "애니커스텀 (AnyCustom)",
+  "region_sido": "경기",
+  "region_detail": "경기 김포",
+  "categories": [
+   "shelf"
+  ],
+  "work": "PV5 카고 전용 철제 선반 시스템·평탄화 제조(스탠다드·라지 선반, 몰리패널), 전국 설치점에서 시공",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-9306-7759"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 28,
+  "name": "맥스커스텀",
+  "region_sido": "경기",
+  "region_detail": "경기 고양",
+  "categories": [
+   "flat"
+  ],
+  "work": "PV5 카고 오픈격벽 시공(서원모터스 협력점)",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "0507-1409-5690"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 29,
+  "name": "올댓오토모빌 (주식회사 소브)",
+  "region_sido": "충남",
+  "region_detail": "충남 천안 (가맹 지점)",
+  "categories": [
+   "shelf",
+   "wrap",
+   "electric",
+   "flat"
+  ],
+  "work": "PV5 신차패키지(썬팅·PPF·블랙박스·방음), 철제 선반, 알루미늄 보호판, 몰리패널, 바닥·격벽·캠핑 풀패키지",
+  "price_public": "철제 선반 패키지 152.8만원 / 알루미늄 보호판 88만원 / 몰리패널 174.4만원",
+  "price_note": "",
+  "tel": [
+   "1688-6867"
+  ],
+  "links": [
+   {
+    "label": "PV5 페이지",
+    "href": "http://allthatautomobile.com/782"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 30,
+  "name": "스카이멀티",
+  "region_sido": "인천",
+  "region_detail": "인천",
+  "categories": [
+   "flat",
+   "shelf",
+   "electric"
+  ],
+  "work": "PV5 격벽 제거·오픈도어, 평탄화키트·매트, 선반·몰리패널, 캠핑카 튜닝, 방음",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1566-8283",
+   "010-4325-8283"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "http://www.skymulty.co.kr"
+   },
+   {
+    "label": "네이버 블로그",
+    "href": "https://blog.naver.com/skyjun3189"
+   }
+  ],
+  "photo": "images/companies/30.jpg",
+  "photo_credit": "스카이멀티",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 31,
+  "name": "스페이스텐드 / 프리미엄스테이션 하남",
+  "region_sido": "경기",
+  "region_detail": "경기 하남",
+  "categories": [
+   "flat",
+   "shelf"
+  ],
+  "work": "PV5 카고 프리미엄 알루미늄 바닥·수납장·접이식 선반. 본사 시공 또는 전국 출장 시공",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "02-6959-1228"
+  ],
+  "links": [
+   {
+    "label": "네이버 블로그",
+    "href": "https://m.blog.naver.com/spacetend"
+   }
+  ],
+  "photo": "images/companies/31.jpg",
+  "photo_credit": "스페이스텐드",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 35,
+  "name": "오토렉스(주)",
+  "region_sido": "울산",
+  "region_detail": "울산 (서울 양재 지점)",
+  "categories": [
+   "cold",
+   "truck"
+  ],
+  "work": "내장·냉동탑차 전문. 기아 PV5 카고 커스터마이징 품목 개발·양산",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "052-221-8100",
+   "A/S 1833-8336"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://atrex.co.kr"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 38,
+  "name": "(주)복지프랜드",
+  "region_sido": "경기",
+  "region_detail": "경기 평택",
+  "categories": [
+   "care"
+  ],
+  "work": "레이·카니발·PV5 저상슬로프 휠체어 경사로 차량 제작",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "031-681-1812",
+   "070-4693-0930"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://bjfriend.co.kr"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 40,
+  "name": "카스페이스 구로본점",
+  "region_sido": "서울",
+  "region_detail": "서울 구로",
+  "categories": [
+   "wrap",
+   "electric",
+   "flat"
+  ],
+  "work": "PV5 신차패키지(썬팅·PPF·유리 발수·블랙박스), 오픈형 격벽 개조",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "010-7711-0158"
+  ],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": false,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 34,
+  "name": "이브이앤솔루션 (EV&Solution)",
+  "region_sido": "서울",
+  "region_detail": "서울 / 전북 군산",
+  "categories": [
+   "cold",
+   "truck"
+  ],
+  "work": "기아 공식 PBV 컨버전 파트너. 기아 PV5 기반 전기 냉동·냉장 탑차 스테고-K",
+  "price_public": "",
+  "price_note": "",
+  "tel": [],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://www.evnsolution.com"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": true,
+  "updated": "2026-12-12",
+  "contact_note": "문의는 홈페이지로",
+  "sido_also": [
+   "전북"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "(주)보가",
+  "region_sido": "인천",
+  "region_detail": "인천",
+  "categories": [
+   "truck",
+   "care"
+  ],
+  "work": "기아 공식 PBV 컨버전 파트너. PV5 특장: 순찰차, 세탁물 운송차, 바이크 수송차. 카니발 하이리무진 전문",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1599-8088"
+  ],
+  "links": [
+   {
+    "label": "홈페이지",
+    "href": "https://www.boga-tec.co.kr"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": true,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 37,
+  "name": "(주)아이버스",
+  "region_sido": "전북",
+  "region_detail": "전북 김제",
+  "categories": [
+   "care"
+  ],
+  "work": "기아 공식 PBV 컨버전 파트너. PV5 어린이 통학차량, 전기 통학버스",
+  "price_public": "",
+  "price_note": "",
+  "tel": [
+   "1544-0547"
+  ],
+  "links": [
+   {
+    "label": "PV5 페이지",
+    "href": "https://i-bus.kr/pv5/"
+   }
+  ],
+  "photo": "images/companies/37.jpg",
+  "photo_credit": "(주)아이버스",
+  "official_partner": true,
+  "updated": "2026-12-12"
+ },
+ {
+  "id": 44,
+  "name": "기아 PBV 컨버전 센터",
+  "region_sido": "경기",
+  "region_detail": "경기 화성",
+  "categories": [
+   "truck",
+   "camper",
+   "cold"
+  ],
+  "work": "기아가 협력사와 오픈베드·라이트 캠퍼·내장탑차·냉동탑차 컨버전 모델을 생산하는 공식 센터",
+  "price_public": "",
+  "price_note": "",
+  "tel": [],
+  "links": [
+   {
+    "label": "기아 PBV 컨버전",
+    "href": "https://www.kia.com/kr/pbv/kia-pbv/conversion"
+   }
+  ],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": true,
+  "updated": "2026-12-12",
+  "contact_note": "협력사 대상 운영, 개인 문의는 기아 영업점으로"
+ },
+ {
+  "id": 45,
+  "name": "기아 PV5 WAV (공식 완성차)",
+  "region_sido": "전국",
+  "region_detail": "전국 기아 영업점",
+  "categories": [
+   "care"
+  ],
+  "work": "휠체어 승객용 PV5 WAV: 측면 슬라이딩 도어, 수동식 인플로어 2단 슬로프, 전후방 고정장치. 외부 개조 없이 기아가 완성차로 판매",
+  "price_public": "5,300만원 (세제혜택 전, 기아 공식 발표)",
+  "price_note": "",
+  "tel": [],
+  "links": [],
+  "photo": "",
+  "photo_credit": "",
+  "official_partner": true,
+  "updated": "2026-12-12",
+  "contact_note": "구매·문의는 기아 영업점으로"
+ }
+]

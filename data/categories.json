@@ -1,0 +1,87 @@
+[
+ {
+  "id": "camper",
+  "name": "캠핑카·캠퍼밴",
+  "emoji": "🏕️",
+  "desc": "침상·주방·팝업루프 등을 넣어 머물고 잘 수 있게 만드는 작업",
+  "models": [
+   "cargo",
+   "passenger"
+  ]
+ },
+ {
+  "id": "flat",
+  "name": "차박·평탄화·오픈격벽",
+  "emoji": "🛏️",
+  "desc": "바닥을 평평하게 만들고 침상·격벽을 손보는 작업",
+  "models": [
+   "cargo",
+   "passenger"
+  ]
+ },
+ {
+  "id": "office",
+  "name": "이동식 사무실",
+  "emoji": "💼",
+  "desc": "책상·수납을 넣어 일하는 공간으로 꾸미는 작업(구조변경이 따를 수 있음)",
+  "models": [
+   "cargo"
+  ]
+ },
+ {
+  "id": "shelf",
+  "name": "선반·적재",
+  "emoji": "📦",
+  "desc": "화물칸 선반·바닥·수납으로 적재 공간을 정리하는 작업",
+  "models": [
+   "cargo"
+  ]
+ },
+ {
+  "id": "wrap",
+  "name": "랩핑·PPF·썬팅",
+  "emoji": "🎨",
+  "desc": "외관 보호와 색 변경, 썬팅 등 외장 시공",
+  "models": [
+   "cargo",
+   "passenger"
+  ]
+ },
+ {
+  "id": "electric",
+  "name": "전장",
+  "emoji": "🔋",
+  "desc": "배터리·인버터·블랙박스 등 전기·전자 장비 설치",
+  "models": [
+   "cargo",
+   "passenger"
+  ]
+ },
+ {
+  "id": "truck",
+  "name": "탑차·오픈베드 특장",
+  "emoji": "🚚",
+  "desc": "적재함·오픈베드 등 업무용 특장 작업",
+  "models": [
+   "cargo"
+  ]
+ },
+ {
+  "id": "care",
+  "name": "교통약자·통학차",
+  "emoji": "♿",
+  "desc": "휠체어 차량, 어린이 통학차 등 인증이 필요한 특장",
+  "models": [
+   "passenger"
+  ]
+ },
+ {
+  "id": "cold",
+  "name": "냉동·냉장 탑차",
+  "emoji": "❄️",
+  "desc": "냉동·냉장 탑차 등 온도 관리 특장",
+  "models": [
+   "cargo"
+  ]
+ }
+]
