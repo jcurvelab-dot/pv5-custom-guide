@@ -257,7 +257,7 @@ async function init() {
     if (pf !== frameCur && frameTex[pf]) { frameCur = pf; pass.userData.u.map.value = frameTex[pf]; }
     pass.position.set(px, -0.06, pz); pass.userData.u.uAlpha.value = pa; pass.visible = pa > 0.01;
     // 카고
-    const cx = lerp(7.5, 0.3, inC) + lerp(0, -8, outC), cz = lerp(-1.5, 0.5, inC) - outC * 1.5 + seg(P, 0.48, 0.66) * 0.7;
+    const cx = lerp(7.5, camera.aspect > 1 ? -0.9 : 0.3, inC) + lerp(0, -8, outC), cz = lerp(-1.5, 0.5, inC) - outC * 1.5 + seg(P, 0.48, 0.66) * 0.7;
     const ca = inC * (1 - outC);
     cargo.position.set(cx, -0.04, cz); cargo.userData.u.uAlpha.value = ca; cargo.visible = ca > 0.01;
 
@@ -309,7 +309,7 @@ async function init() {
     mouse.on = lerp(mouse.on, mouse.onT, 0.08);
     mouse.sx = lerp(mouse.sx, fine ? mouse.x : 0, 0.06); mouse.sy = lerp(mouse.sy, fine ? mouse.y : 0, 0.06);
     const wide = camera.aspect > 1 ? 1 : 0;
-    const dollyZ = 1.8 + (1 - wide) * (ca * 4.5 + pa * 1.2) + lerp(13, 8.4, intro) - turn1 * 1.4 + out1 * 0.8 - seg(P, 0.48, 0.66) * 1.2 + outC * 1.0 - in2 * 0.6 + ip * 1.4;
+    const dollyZ = 1.8 + (1 - wide) * (ca * 4.5 + pa * 1.2) + lerp(13, 8.4, intro) - turn1 * 1.4 + out1 * 0.8 - seg(P, 0.48, 0.66) * (wide ? 0.4 : 1.2) + outC * 1.0 - in2 * 0.6 + ip * 1.4;
     const camY = lerp(2.6, 1.35, intro) - turn1 * 0.25 + ip * 0.6;
     const orbit = Math.sin(P * Math.PI * 2) * 0.9;
     camera.position.set(orbit + mouse.sx * 0.9 - wide * 1.3, camY + mouse.sy * 0.45, dollyZ);
