@@ -27,7 +27,7 @@
     /* texts */
     document.title = site.title + ' | ' + site.counsel.dealer + ' ' + site.counsel.name + ' ' + site.counsel.role;
     $('#heroSub').textContent = site.description;
-    $('#doorNote').textContent = site.door_note;
+    $('#doorNote').textContent = site.image_note || '';
     var S = site.sections;
     $('#catTitle').textContent = S.categories.title; $('#catSub').textContent = S.categories.sub;
     $('#offTitle').textContent = S.official.title; $('#offSub').textContent = site.official_note || S.official.sub;
@@ -55,32 +55,32 @@
     tg.innerHTML = '<span class="pill"></span>' + modelKeys.map(function (k, i) {
       return '<button type="button" role="tab" data-model="' + k + '" data-label="' + esc(site.models[k].label) + '" aria-selected="' + (i === 0) + '">' + esc(site.models[k].label) + '</button>';
     }).join('');
-    var holder = $('#holder');
-    holder.innerHTML = modelKeys.map(function (k) { return carHtml(k, site.models[k]); }).join('');
-    function carHtml(k, m) {
-      var g = m.geo, pct = function (v, t) { return (v / t * 100).toFixed(3) + '%'; };
-      var box = function (o, extra) { return 'left:' + pct(o.x, g.w) + ';top:' + pct(o.y, g.h) + ';width:' + pct(o.w, g.w) + ';height:' + pct(o.h, g.h) + ';' + (extra || ''); };
-      var lamp = function (cls, o) { return '<i class="lamp ' + cls + '" style="left:' + pct(o.x, g.w) + ';top:' + pct(o.y, g.h) + ';width:' + pct(o.w, g.w) + ';height:' + pct(o.h, g.h) + ';' + (o.rot ? '--rot:' + o.rot + 'deg;' : '') + '"></i>'; };
-      return '<div class="car" data-model="' + k + '" style="--ar:' + g.w + '/' + g.h + '">' +
-        '<div class="art">' +
-        '<img class="body" src="' + m.img + '" alt="기아 PV5 ' + esc(m.label) + ' 측면 (기아 공식 이미지)" width="' + g.w + '" height="' + g.h + '" decoding="async">' +
-        '<img class="lit" src="' + m.img + '" alt="" aria-hidden="true" loading="lazy">' +
-        lamp('beam', g.beam) + lamp('head', g.head) +
-        '<div class="opening" style="' + box(g.door, '-webkit-mask-image:url(' + m.door + ');mask-image:url(' + m.door + ');') + '"></div>' +
-        '<img class="door" src="' + m.door + '" alt="" aria-hidden="true" style="' + box(g.door) + '">' +
-        lamp('tail', g.tail) + lamp('turn front', g.front_turn) + lamp('turn rear', g.rear_turn) +
-        '</div></div>';
-    }
+    var pct = function (v, t) { return (v / t * 100).toFixed(3) + '%'; };
+    var lamp = function (cls, o, g) { return '<i class="lamp ' + cls + '" style="left:' + pct(o.x, g.w) + ';top:' + pct(o.y, g.h) + ';width:' + pct(o.w, g.w) + ';height:' + pct(o.h, g.h) + ';' + (o.rot ? '--rot:' + o.rot + 'deg;' : '') + '"></i>'; };
+    /* 카고: 공식 측면 컷아웃 */
+    var cm = site.models.cargo, cg = cm.geo;
+    $('#carCargo').innerHTML = '<span class="car-label">PV5 ' + esc(cm.label) + '</span><div class="art">' +
+      '<img class="body" src="' + cm.img + '" alt="기아 PV5 카고 (기아 공식 이미지)" width="' + cg.w + '" height="' + cg.h + '" decoding="async">' +
+      '<img class="lit" src="' + cm.img + '" alt="" aria-hidden="true">' +
+      lamp('beam', cg.beam, cg) + lamp('head', cg.head, cg) + lamp('tail', cg.tail, cg) + lamp('turn', cg.front_turn, cg) + lamp('turn', cg.rear_turn, cg) +
+      '<i class="shadow"></i><div class="refl" aria-hidden="true"><img src="' + cm.img + '" alt=""></div></div>';
+    /* 패신저: 공식 360° 뷰 프레임 */
+    var pm = site.models.passenger, fr = pm.frames, fg = pm.front;
+    var fsrc = function (n) { return fr.dir + (n < 10 ? '0' : '') + n + fr.ext; };
+    var ff = '';
+    fg.head.forEach(function (o) { ff += lamp('fhead', o, fg); });
+    fg.drl.forEach(function (o) { ff += lamp('fdrl', o, fg); });
+    fg.turn.forEach(function (o) { ff += lamp('turn', o, fg); });
+    $('#carPass').innerHTML = '<span class="car-label">PV5 ' + esc(pm.label) + '</span><div class="art">' +
+      '<i class="lamp fbeam" style="left:' + pct((fg.head[0].x + fg.head[1].x) / 2, fg.w) + ';top:' + pct(fg.head[0].y + 30, fg.h) + '"></i>' +
+      '<img class="body" id="passFrame" src="' + fsrc(fr.from) + '" alt="기아 PV5 패신저 (기아 공식 360° 이미지)" width="' + fr.w + '" height="' + fr.h + '" decoding="async">' +
+      '<img class="lit" id="passLit" src="' + fsrc(fr.from) + '" alt="" aria-hidden="true">' + ff +
+      '<i class="shadow"></i><div class="refl" aria-hidden="true"><img id="passRefl" src="' + fsrc(fr.from) + '" alt=""></div></div>';
+    window.PV5.frameSrc = fsrc;
     var current = modelKeys[0];
     function setModel(k) {
-      if (k === current && holder.querySelector('.is-active')) return;
-      var idx = modelKeys.indexOf(k);
-      holder.querySelectorAll('.car').forEach(function (el) {
-        var i = modelKeys.indexOf(el.dataset.model);
-        el.classList.toggle('is-active', i === idx);
-        el.classList.toggle('is-left', i < idx);
-        el.classList.toggle('is-right', i > idx);
-      });
+      if (k === current) return;
+      var sc = $('#scene'); sc.classList.toggle('f-cargo', k === 'cargo'); sc.classList.toggle('f-pass', k === 'passenger');
       tg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.model === k)); });
       var m = site.models[k];
       $('#modelLine').innerHTML = '<b>' + esc(m.label) + '</b> → ' + esc(m.line);
@@ -203,6 +203,31 @@
       var card = e.target.closest('.card[data-id]'); if (card) openDetail(card.dataset.id);
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var card = e.target.closest && e.target.closest('.card[data-id]'); if (card && e.target === card) openDetail(card.dataset.id); } });
+
+    /* 프로모션: data/site.json 의 promo (enabled:false 면 숨김) */
+    (function () {
+      var pr = site.promo; if (!pr || !pr.enabled || !pr.text) return;
+      var ptel = 'tel:' + String(pr.tel || cn.tel).replace(/[^0-9]/g, '');
+      var KEY = 'pv5PromoSnooze', snoozed = false;
+      try { snoozed = Date.now() < Number(localStorage.getItem(KEY) || 0); } catch (e) {}
+      var hdr = document.querySelector('.top'); if (hdr) document.documentElement.style.setProperty('--hdr', hdr.offsetHeight + 'px');
+      var bar = document.createElement('div'); bar.className = 'promo-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', '알림');
+      bar.innerHTML = '<span class="dot" aria-hidden="true"></span><span>' + esc(pr.text) + '</span><a class="promo-btn" href="' + ptel + '">' + esc(pr.button || '문의하기') + '</a><button class="promo-x" type="button" aria-label="배너 닫기">✕</button>';
+      document.body.appendChild(bar);
+      if (!snoozed) { bar.classList.add('on'); document.body.classList.add('promo-on'); }
+      bar.querySelector('.promo-x').addEventListener('click', function () { bar.classList.remove('on'); document.body.classList.remove('promo-on'); try { localStorage.setItem(KEY, String(Date.now() + (pr.snooze_hours || 24) * 3600e3)); } catch (e) {} });
+      if (snoozed) return;
+      var toast = document.createElement('div'); toast.className = 'promo-toast'; toast.setAttribute('role', 'status');
+      toast.innerHTML = '<small>알림</small><p>' + esc(pr.text) + '</p><a class="promo-btn" href="' + ptel + '">☎ ' + esc(pr.button || '문의하기') + '</a><button class="promo-x" type="button" aria-label="알림 닫기">✕</button>';
+      document.body.appendChild(toast);
+      var shown = false;
+      var show = function () { if (shown) return; shown = true; toast.classList.add('on'); };
+      var heroEl = document.getElementById('hero');
+      var heroOut = function () { var r = heroEl.getBoundingClientRect(); return r.bottom < innerHeight * 0.5; };
+      setTimeout(function wait() { if (heroOut()) show(); else setTimeout(wait, 800); }, (pr.toast_delay_sec || 6) * 1000);
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting) show(); }, { threshold: 0.1 }).observe(document.getElementById('find'));
+      toast.querySelector('.promo-x').addEventListener('click', function () { toast.classList.remove('on'); try { localStorage.setItem(KEY, String(Date.now() + (pr.snooze_hours || 24) * 3600e3)); } catch (e) {} });
+    })();
 
     window.dispatchEvent(new CustomEvent('pv5:ready'));
   }

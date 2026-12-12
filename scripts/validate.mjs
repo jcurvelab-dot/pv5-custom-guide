@@ -44,7 +44,11 @@ if ((site.title || '').includes('부천')) err('site.title 에 "부천" 포함 �
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 if (/<title>[^<]*부천/.test(html)) err('index.html <title> 에 "부천" 포함 금지');
 scan('index.html', html);
-for (const m of Object.values(site.models)) for (const f of [m.img, m.door]) if (!fs.existsSync(path.join(root, f))) err(`site.json: 이미지 없음 ${f}`);
+for (const m of Object.values(site.models)) {
+  const files = m.img ? [m.img] : [];
+  if (m.frames) { const f = m.frames; for (let n = f.range[0]; n <= f.range[1]; n++) files.push(f.dir + String(n).padStart(2, '0') + f.ext); }
+  for (const f of files) if (!fs.existsSync(path.join(root, f))) err(`site.json: 이미지 없음 ${f}`);
+}
 for (const it of site.interior) if (!fs.existsSync(path.join(root, it.img))) err(`site.json: 이미지 없음 ${it.img}`);
 // 사용하지 않는 업체 사진 안내
 const dir = path.join(root, 'images/companies');
